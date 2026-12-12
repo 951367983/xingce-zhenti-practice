@@ -109,6 +109,75 @@ th{background:#f2f6fb;color:#3a4a5c}
 .tm-qs{display:flex;flex-wrap:wrap;gap:6px}
 .tm-q{border:1px solid #cfe0f5;background:#f2f7fe;color:#173a5e;border-radius:8px;padding:5px 10px;font-size:12px;cursor:pointer}
 @media(max-width:640px){.tm-box{max-height:92vh}.tm-grid{grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}.tm-bd{padding:12px}.tm-ti{font-size:15px}}
+/* 笔记页练习 */
+#noteModal{display:none;position:fixed;inset:0;background:rgba(10,22,36,.55);z-index:1000;align-items:center;justify-content:center;padding:10px}
+.nt-box{background:#fff;border-radius:12px;width:min(920px,97vw);max-height:90vh;display:flex;flex-direction:column;box-shadow:0 12px 44px rgba(0,0,0,.24);overflow:hidden}
+.nt-hd{display:flex;align-items:center;gap:8px;padding:11px 15px;border-bottom:1px solid #e6ebf2;font-weight:700;font-size:14px;flex-wrap:wrap}
+.nt-hd .nt-sub{font-weight:400;color:#6b7a8c;font-size:11.5px}
+.nt-hd .nt-x{margin-left:auto;border:0;background:#f1f5f9;border-radius:8px;width:30px;height:30px;cursor:pointer;font-size:14px;line-height:1}
+.nt-bd{padding:13px 15px 26px;overflow:auto;-webkit-overflow-scrolling:touch}
+.nt-bar{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.nt-jump{flex:1 1 150px;min-width:120px;box-sizing:border-box;padding:8px 11px;border:1px solid #d7dee8;border-radius:9px;font-size:13.5px}
+.nt-sel{flex:1 1 170px;min-width:130px;padding:8px 10px;border:1px solid #d7dee8;border-radius:9px;font-size:13px;background:#fff}
+.nt-chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.nt-chip{border:1px solid #d7dee8;background:#f8fafd;color:#31465c;border-radius:999px;padding:5px 11px;font-size:12px;cursor:pointer;white-space:nowrap}
+.nt-chip.on{background:#173a5e;border-color:#173a5e;color:#fff}
+.nt-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:9px}
+.nt-card{display:flex;flex-direction:column;gap:4px;padding:10px 12px;border:1px solid #dfe6ef;border-radius:10px;background:#fff;text-align:left;cursor:pointer}
+.nt-card:hover{border-color:#9dbfe0;background:#f7fbff}
+.nt-ch{display:flex;align-items:center;gap:6px}
+.nt-ch b{font-size:13px;color:#173a5e;font-weight:600;line-height:1.4}
+.nt-pg{background:#173a5e;color:#fff;font-size:11px;padding:1px 7px;border-radius:6px;font-weight:600;flex:0 0 auto}
+.nt-cs{font-size:11.5px;color:#0b6b4f}
+.nt-cq{font-size:11.5px;color:#7a8797;line-height:1.5}
+.nt-hint{color:#5a6a7d;font-size:13px}
+.nt-rel{font-size:12px;color:#41556b;margin-bottom:10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.nt-relb{border:1px solid #cfe0f5;background:#f2f7fe;color:#173a5e;border-radius:7px;padding:3px 8px;font-size:11.5px;cursor:pointer}
+.nt-crumb{margin-bottom:8px}
+.nt-lk{border:0;background:none;color:#0b6b4f;font-size:13px;cursor:pointer;padding:0}
+.nt-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:16px;font-weight:700;color:#12283f;margin-bottom:10px}
+.nt-meta{font-size:12px;font-weight:400;color:#6b7a8c}
+.nt-chain{border:1px solid #cfe0f5;background:#f4f9ff;border-radius:10px;padding:9px 12px;margin-bottom:14px}
+.nt-chain summary{cursor:pointer;font-size:13px;font-weight:600;color:#0b6b4f}
+.nt-kv{margin:8px 0 0;font-size:13px;line-height:1.7}
+.nt-kv b{display:block;color:#0b6b4f;font-size:12px;margin-bottom:1px}
+.nt-kv p{margin:0;color:#22303f}
+.nt-dim{color:#6b7a8c!important}
+.nt-q{border:1px solid #e3e9f1;border-radius:11px;padding:11px 12px;margin-bottom:13px;background:#fff}
+.nt-qt{font-size:13px;font-weight:700;color:#173a5e;margin-bottom:8px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.nt-tp{font-weight:400;font-size:11px;background:#eef4fb;color:#3a5673;border-radius:5px;padding:1px 6px}
+.nt-done{font-weight:400;font-size:11px;color:#0b6b4f}
+.nt-stem img{max-width:100%;width:auto;max-height:230px;display:block;margin:0 auto 8px}
+.nt-opts{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.nt-opt{position:relative;border:1.5px solid #dbe3ec;border-radius:9px;background:#fff;padding:6px 4px 4px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.nt-opt img{max-width:100%;max-height:96px;object-fit:contain}
+.nt-opt .nt-lab{font-size:11.5px;color:#5a6a7d;font-weight:600}
+.nt-opt.ok{border-color:#0b8a4f;background:#effaf3}
+.nt-opt.ok .nt-lab{color:#0b8a4f}
+.nt-opt.no{border-color:#c0392b;background:#fdf1f0}
+.nt-opt.no .nt-lab{color:#c0392b}
+.nt-res{margin-top:8px;font-size:12.5px;color:#31465c}
+.nt-res .nt-ok{color:#0b8a4f}.nt-res .nt-no{color:#c0392b}
+.nt-null{color:#a1691f}
+.nt-cn{margin-top:6px;font-size:12px;color:#41556b;line-height:1.65}
+.nt-cn b{color:#0b6b4f;margin-right:5px}
+.nt-orig{margin-top:8px;font-size:12px;color:#5a6a7d}
+.nt-orig summary{cursor:pointer;color:#3a5673}
+.nt-orig img{max-width:100%;margin-top:6px;border:1px solid #eef2f7;border-radius:6px}
+.nt-foot{margin-top:6px;padding-top:10px;border-top:1px solid #eef2f7;display:flex;flex-direction:column;gap:8px}
+.nt-rate{font-size:13px;font-weight:600;color:#0b6b4f}
+.nt-btns{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:640px){
+ .nt-box{max-height:94vh;width:97vw}
+ .nt-bd{padding:11px 11px 22px}
+ .nt-cards{grid-template-columns:1fr}
+ .nt-opts{grid-template-columns:repeat(2,1fr)}
+ .nt-stem img{max-height:170px}
+ .nt-opt img{max-height:84px}
+ .nt-chip{font-size:11.5px;padding:5px 9px}
+ .nt-hd .nt-sub{display:none}
+ .nt-head{font-size:15px}
+}
 </style>
 </head>
 <body>
@@ -592,7 +661,7 @@ function modName(){return S.mod==="pd"?"判断推理":(S.mod==="sl"?"数量关�
 function renderMethod(){
 const html=S.mod==="pd"?pdMethod():(S.mod==="sl"?slMethod():(S.mod==="zl"?zlMethod():yyMethod()));
 document.getElementById("methodCard").innerHTML=html}
-function pdMethod(){return '<div style="margin:0 0 12px"><button class="btn" onclick="treeOpen(0)" style="padding:8px 14px;font-size:13px">🌳 打开图推决策树（118 页笔记判定链）</button><span style="color:var(--sub);font-size:12px;margin-left:8px">按图形特征逐层点选</span></div>'+
+function pdMethod(){return '<div style="margin:0 0 12px"><button class="btn" onclick="treeOpen(0)" style="padding:8px 14px;font-size:13px">🌳 打开图推决策树（118 页笔记判定链）</button><button class="btn" onclick="noteOpen(0)" style="padding:8px 14px;font-size:13px;margin-left:8px">📒 笔记页练习（20 页 · 67 题）</button><span style="color:var(--sub);font-size:12px;margin-left:8px">按图形特征逐层点选</span></div>'+
 '<div style="font-size:13.5px;line-height:2">'+
 '<b>图形推理（先定性后定量）：</b>组成相同→位置类（平移/旋转/翻转）；组成相似→样式类（求同/存异/黑白叠加）；组成不同→先属性（对称/曲直/开闭）后数量（点线面素）；立体类→展开图用相对面/公共边，拼合看凹凸对应。<br>'+
 '<b>定义判断（关键信息法）：</b>①拆定义成分（主体/对象/方式/结果/目的）；②多定义先看提问锁哪个定义；③选非题警惕“加强/肯定”表述混入；④干扰项惯用手法：偷换主体（把“企业”换成“个人”）、扩大/缩小范围（把“违规程度高”换成“所有”）、遗漏要件（只满足部分关键信息）。<br>'+
@@ -656,6 +725,138 @@ function treeHTML(){
   h+='<div class="tm-grid">'+arr.map(function(x){return '<button class="tm-c" onclick="treeGo(\''+treeEsc(x[0])+'\',0)"><b>'+treeEsc(x[0])+'</b><span>'+x[1]+' 条</span></button>'}).join("")+'</div>';
   return h;
 }
+/* ===== 笔记页练习（笔记页练习） ===== */
+const NOTE_PAGES=[{"page": 1, "cat": "图形推理", "topic": "图形推理", "chain": {"signal": "（大类封面页，无判定条件）", "exclude": "", "rule": "整份图推笔记的封面页，仅手写标题，无例题、无判定口径", "annotation": "仅手写标题「图形推理」，无例题无批注"}, "qs": []}, {"page": 2, "cat": "黑白块", "topic": "黑白块·对称", "chain": {"signal": "看到方格内黑白小球/方块排列，整体不成笔画、部分数也不整，转而观察黑块或白块自身是否成轴对称/中心对称", "exclude": "", "rule": "黑球无规律时看白球：①③⑤轴对称、②④中心对称；或黑格对称；对称轴可 45° 转动；也可分组看黑对称/白对称", "annotation": "黑球无规律↓白球对称：135轴对称，24中心对称；黑球无规律↓白球↓对称方式；黑格对称↓对称轴1条，45°转动；13黑对称，24白对称，5黑对称"}, "qs": [{"type": "一条式", "stem": "img/note/p002_q1_s.jpg", "opts": ["img/note/p002_q1_A.jpg", "img/note/p002_q1_B.jpg", "img/note/p002_q1_C.jpg", "img/note/p002_q1_D.jpg"], "orig": "img/note/p002_q1_orig.jpg", "ans": 0, "chain_note": "黑球无规律→看白球对称：①③⑤轴对称，②④中心对称"}, {"type": "分组分类", "stem": "img/note/p002_q2_s.jpg", "opts": ["img/note/p002_q2_A.jpg", "img/note/p002_q2_B.jpg", "img/note/p002_q2_C.jpg", "img/note/p002_q2_D.jpg"], "orig": "img/note/p002_q2_orig.jpg", "ans": 2, "chain_note": "黑球无规律→看白球→按对称方式分组"}, {"type": "一条式", "stem": "img/note/p002_q3_s.jpg", "opts": ["img/note/p002_q3_A.jpg", "img/note/p002_q3_B.jpg", "img/note/p002_q3_C.jpg", "img/note/p002_q3_D.jpg"], "orig": "img/note/p002_q3_orig.jpg", "ans": 1, "chain_note": "黑格对称→对称轴1条，按45°转动"}, {"type": "一条式", "stem": "img/note/p002_q4_s.jpg", "opts": ["img/note/p002_q4_A.jpg", "img/note/p002_q4_B.jpg", "img/note/p002_q4_C.jpg", "img/note/p002_q4_D.jpg"], "orig": "img/note/p002_q4_orig.jpg", "ans": 1, "chain_note": "①③黑对称、②④白对称→第⑤个应为黑对称"}]}, {"page": 3, "cat": "黑白块", "topic": "黑白块·对称（续）", "chain": {"signal": "黑白方格方阵延续上页：黑格不成规律时看白格对称，或画黑格对称轴看朝向", "exclude": "移动、黑白运算", "rule": "白格对称：13轴对称、24中心对称；分组看黑格对称轴方向；顺推时黑格对称轴逆时针45°转动", "annotation": "黑格无规律↓白格对称 13轴对称，24中心对称；黑格对称轴方向；移动：图形数量不对 黑白运算：题型不对 黑格对称轴逆时针45°"}, "qs": [{"type": "一条式", "stem": "img/note/p003_q1_s.jpg", "opts": ["img/note/p003_q1_A.jpg", "img/note/p003_q1_B.jpg", "img/note/p003_q1_C.jpg", "img/note/p003_q1_D.jpg"], "orig": "img/note/p003_q1_orig.jpg", "ans": 2, "chain_note": "黑格无规律→看白格对称：①③轴对称，②④中心对称"}, {"type": "分组分类", "stem": "img/note/p003_q2_s.jpg", "opts": ["img/note/p003_q2_A.jpg", "img/note/p003_q2_B.jpg", "img/note/p003_q2_C.jpg", "img/note/p003_q2_D.jpg"], "orig": "img/note/p003_q2_orig.jpg", "ans": 0, "chain_note": "按黑格对称轴方向分组"}, {"type": "一条式", "stem": "img/note/p003_q3_s.jpg", "opts": ["img/note/p003_q3_A.jpg", "img/note/p003_q3_B.jpg", "img/note/p003_q3_C.jpg", "img/note/p003_q3_D.jpg"], "orig": "img/note/p003_q3_orig.jpg", "ans": 0, "chain_note": "移动：图形数量不对；黑白运算：题型不对；黑格对称轴逆时针45°"}, {"type": "分组分类", "stem": "img/note/p003_q4_s.jpg", "opts": ["img/note/p003_q4_A.jpg", "img/note/p003_q4_B.jpg", "img/note/p003_q4_C.jpg", "img/note/p003_q4_D.jpg"], "orig": "img/note/p003_q4_orig.jpg", "ans": null, "chain_note": "按黑格对称轴方向分组"}]}, {"page": 4, "cat": "黑白块", "topic": "黑白块·一笔画", "chain": {"signal": "黑白小球/方块连成单线轮廓，数对称性、部分数都不行时，数黑块（或白球）连通图形的笔画数（奇点数）", "exclude": "", "rule": "按黑块连通图形的笔画数分组或顺推：笔画数 1、2 两类", "annotation": "各图旁手写笔画数（2/2/1/1/1/2 等）"}, "qs": [{"type": "分组分类", "stem": "img/note/p004_q1_s.jpg", "opts": ["img/note/p004_q1_A.jpg", "img/note/p004_q1_B.jpg", "img/note/p004_q1_C.jpg", "img/note/p004_q1_D.jpg"], "orig": "img/note/p004_q1_orig.jpg", "ans": 2, "chain_note": "按笔画数分组：图下手写数字②②①①①②，①②⑥为2笔，③④⑤为1笔"}, {"type": "一条式", "stem": "img/note/p004_q2_s.jpg", "opts": ["img/note/p004_q2_A.jpg", "img/note/p004_q2_B.jpg", "img/note/p004_q2_C.jpg", "img/note/p004_q2_D.jpg"], "orig": "img/note/p004_q2_orig.jpg", "ans": 3, "chain_note": "数笔画：题干均为2笔；选项下手写①③③②，选2笔的D"}, {"type": "一条式", "stem": "img/note/p004_q3_s.jpg", "opts": ["img/note/p004_q3_A.jpg", "img/note/p004_q3_B.jpg", "img/note/p004_q3_C.jpg", "img/note/p004_q3_D.jpg"], "orig": "img/note/p004_q3_orig.jpg", "ans": 1, "chain_note": "数笔画：题干为2笔；选项下手写①②①①，选2笔的B"}]}, {"page": 5, "cat": "黑白块", "topic": "黑白块·分割部分", "chain": {"signal": "方格中散落黑白小球，对称✗、一笔画✗都排除后，观察小球把方格分割成几个独立部分", "exclude": "对称、一笔画", "rule": "数小球将方格分割的部分数，顺推 1、2、3、4 → 问号处 5；分组按黑球部分数/白球部分数分类；白：黑横向到边，纵向到底", "annotation": "白：黑横向到边，纵向到底；对称✗ 一笔画✗ 小球将方格分割部分数√ 依次是1234→5；黑球部分数；白球部分数"}, "qs": [{"type": "一条式", "stem": "img/note/p005_q1_s.jpg", "opts": ["img/note/p005_q1_A.jpg", "img/note/p005_q1_B.jpg", "img/note/p005_q1_C.jpg", "img/note/p005_q1_D.jpg"], "orig": "img/note/p005_q1_orig.jpg", "ans": 2, "chain_note": "对称✗、一笔画✗；小球将方格分割部分数✓，依次1234→5"}, {"type": "分组分类", "stem": "img/note/p005_q2_s.jpg", "opts": ["img/note/p005_q2_A.jpg", "img/note/p005_q2_B.jpg", "img/note/p005_q2_C.jpg", "img/note/p005_q2_D.jpg"], "orig": "img/note/p005_q2_orig.jpg", "ans": 0, "chain_note": "按小球分割方格的部分数分组"}, {"type": "两段式", "stem": "img/note/p005_q3_s.jpg", "opts": ["img/note/p005_q3_A.jpg", "img/note/p005_q3_B.jpg", "img/note/p005_q3_C.jpg", "img/note/p005_q3_D.jpg"], "orig": "img/note/p005_q3_orig.jpg", "ans": 0, "chain_note": "黑球部分数：左组1/2/3，右组1/2/3"}, {"type": "分组分类", "stem": "img/note/p005_q4_s.jpg", "opts": ["img/note/p005_q4_A.jpg", "img/note/p005_q4_B.jpg", "img/note/p005_q4_C.jpg", "img/note/p005_q4_D.jpg"], "orig": "img/note/p005_q4_orig.jpg", "ans": 1, "chain_note": "按白球部分数分组"}]}, {"page": 6, "cat": "黑白块", "topic": "黑白块·分割部分（续）", "chain": {"signal": "黑白球方阵延续上页：蓝框沿黑/白块连通区域勾画，部分数逐幅递增或恒定", "exclude": "", "rule": "沿连通路径勾画分割部分；部分数恒定为2，或顺推 1、2、3、4、5 → 6", "annotation": "沿黑块/白块分割路径蓝线勾画；手写部分数 2 / 12345"}, "qs": [{"type": "一条式", "stem": "img/note/p006_q1_s.jpg", "opts": ["img/note/p006_q1_A.jpg", "img/note/p006_q1_B.jpg", "img/note/p006_q1_C.jpg", "img/note/p006_q1_D.jpg"], "orig": "img/note/p006_q1_orig.jpg", "ans": 0, "chain_note": "黑球部分数均为2部分"}, {"type": "一条式", "stem": "img/note/p006_q2_s.jpg", "opts": ["img/note/p006_q2_A.jpg", "img/note/p006_q2_B.jpg", "img/note/p006_q2_C.jpg", "img/note/p006_q2_D.jpg"], "orig": "img/note/p006_q2_orig.jpg", "ans": 1, "chain_note": "部分数下手写1→5顺推"}, {"type": "一条式", "stem": "img/note/p006_q3_s.jpg", "opts": ["img/note/p006_q3_A.jpg", "img/note/p006_q3_B.jpg", "img/note/p006_q3_C.jpg", "img/note/p006_q3_D.jpg"], "orig": "img/note/p006_q3_orig.jpg", "ans": 0, "chain_note": "黑格部分数（下手写均为1）"}]}, {"page": 7, "cat": "黑白块", "topic": "黑白块·行列变化", "chain": {"signal": "黑白球方阵相邻两图有同一行（或同一列）的球完全相同，排除对称、一笔画、部分数后看行列重合", "exclude": "对称、一笔画、分割部分数", "rule": "相邻两图逐行比对：1、2格第4行相同；2、3格第3行相同；3、4格第2行相同；4、5格第1行相同（相同行逐幅上移）", "annotation": "对称✗ 一笔画✗ 分割部分数✗；行列变化：1、2格的第4行相同，2、3格的第3行相同，3、4格的第2行相同↓4、5格的第1行相同"}, "qs": [{"type": "一条式", "stem": "img/note/p007_q1_s.jpg", "opts": ["img/note/p007_q1_A.jpg", "img/note/p007_q1_B.jpg", "img/note/p007_q1_C.jpg", "img/note/p007_q1_D.jpg"], "orig": "img/note/p007_q1_orig.jpg", "ans": 0, "chain_note": "对称✗一笔画✗分割部分数✗；行列变化：1、2格第4行相同，2、3格第3行相同，3、4格第2行相同，4、5格第1行相同"}, {"type": "一条式", "stem": "img/note/p007_q2_s.jpg", "opts": ["img/note/p007_q2_A.jpg", "img/note/p007_q2_B.jpg", "img/note/p007_q2_C.jpg", "img/note/p007_q2_D.jpg"], "orig": "img/note/p007_q2_orig.jpg", "ans": 1, "chain_note": "行列变化：相邻两格存在相同行"}, {"type": "一条式", "stem": "img/note/p007_q3_s.jpg", "opts": ["img/note/p007_q3_A.jpg", "img/note/p007_q3_B.jpg", "img/note/p007_q3_C.jpg", "img/note/p007_q3_D.jpg"], "orig": "img/note/p007_q3_orig.jpg", "ans": 2, "chain_note": "行列变化：多行列相同位置一致"}, {"type": "一条式", "stem": "img/note/p007_q4_s.jpg", "opts": ["img/note/p007_q4_A.jpg", "img/note/p007_q4_B.jpg", "img/note/p007_q4_C.jpg", "img/note/p007_q4_D.jpg"], "orig": "img/note/p007_q4_orig.jpg", "ans": 0, "chain_note": "行列变化：下手写1/3/5/2→4"}]}, {"page": 8, "cat": "黑白块", "topic": "黑白块·移动", "chain": {"signal": "方格中黑块数量有规律地逐幅增加，且黑块在中心四格/外框轨道上平移、旋转，黑球到头反弹", "exclude": "", "rule": "黑格有规律的每幅增加1块；中间黑格绕中心四格顺时针旋转1格；外框顺时针，尾部移动格数为2；黑球平移到头反弹至行/列首末端", "annotation": "黑格有规律的每幅增加1块↓移动：中间黑格绕中心四格旋转，顺时针1格；外框顺时针，尾部移动格数为2；黑球1下移1格，23左移2格，到图2；1继续下移，3左移，2则到头反弹至行最右侧（尾）；↓13到头反弹：1到列首，3到行尾；2继续由行尾左移"}, "qs": [{"type": "一条式", "stem": "img/note/p008_q1_s.jpg", "opts": ["img/note/p008_q1_A.jpg", "img/note/p008_q1_B.jpg", "img/note/p008_q1_C.jpg", "img/note/p008_q1_D.jpg"], "orig": "img/note/p008_q1_orig.jpg", "ans": 2, "chain_note": "黑格有规律每幅增加1块；中间黑格绕中心四格顺时针旋转1格，外框顺时针，尾部移动格数为2"}, {"type": "一条式", "stem": "img/note/p008_q2_s.jpg", "opts": ["img/note/p008_q2_A.jpg", "img/note/p008_q2_B.jpg", "img/note/p008_q2_C.jpg", "img/note/p008_q2_D.jpg"], "orig": "img/note/p008_q2_orig.jpg", "ans": 0, "chain_note": "黑球1下移1格、23左移2格到图2；1继续下移、3左移，2到头反弹至行最右侧；13到头反弹：1到列首、3到行尾，2继续由行尾左移"}]}, {"page": 9, "cat": "标记", "topic": "标记·", "chain": {"signal": "图形内带一个小圆/小三角/小方块等标记元素，标记在边上、框内、面内、重合区、长短边、点边、大小面等位置", "exclude": "", "rule": "按标记的位置/形状/面积分类：框上比框内多1个；外框为单区域图形时看线条数 3456→7；标记钝锐角；标记面相离/相邻；标记形状圆球三角/方块四边；标记面积大面小面", "annotation": "1.小球有的在边上有的在框内 框上：2423 框内：1312↓框上比框内多1个；2.外框为单区域图形↓看线条数3456→7；看小球位置 标记钝锐角：①④⑤钝角 ②③⑥锐角；标记面的位置 ①⑤⑥相离 ②③④相邻；🔔位置考法：相离和相邻→相邻：点连接和线连接；标记形状 ①②⑥圆球三角 ③④⑤方块四边；标记面积大小 ①③④圆球大面 ②⑤⑥三角小面"}, "qs": [{"type": "一条式", "stem": "img/note/p009_q1_s.jpg", "opts": ["img/note/p009_q1_A.jpg", "img/note/p009_q1_B.jpg", "img/note/p009_q1_C.jpg", "img/note/p009_q1_D.jpg"], "orig": "img/note/p009_q1_orig.jpg", "ans": 0, "chain_note": "小球有的在边上有的在框内；框上2423、框内1312，框上比框内多1个；外框为单区域图形；线条数3456→7"}, {"type": "分组分类", "stem": "img/note/p009_q2_s.jpg", "opts": ["img/note/p009_q2_A.jpg", "img/note/p009_q2_B.jpg", "img/note/p009_q2_C.jpg", "img/note/p009_q2_D.jpg"], "orig": "img/note/p009_q2_orig.jpg", "ans": 0, "chain_note": "看小球位置→标记钝锐角：①④⑤钝角，②③⑥锐角"}, {"type": "分组分类", "stem": "img/note/p009_q3_s.jpg", "opts": ["img/note/p009_q3_A.jpg", "img/note/p009_q3_B.jpg", "img/note/p009_q3_C.jpg", "img/note/p009_q3_D.jpg"], "orig": "img/note/p009_q3_orig.jpg", "ans": 0, "chain_note": "标记面的位置：①⑤⑥相离，②③④相邻"}, {"type": "分组分类", "stem": "img/note/p009_q4_s.jpg", "opts": ["img/note/p009_q4_A.jpg", "img/note/p009_q4_B.jpg", "img/note/p009_q4_C.jpg", "img/note/p009_q4_D.jpg"], "orig": "img/note/p009_q4_orig.jpg", "ans": 3, "chain_note": "标记形状：①②⑥圆球三角，③④⑤方块四边"}]}, {"page": 10, "cat": "标记", "topic": "标记·（续）", "chain": {"signal": "延续上页：标记元素落在两个空间的对接处、重合区域、长短边、点边或大小面上", "exclude": "", "rule": "小球+2个空间对接→关系；2空间形状不同→线条；标记数量=线条数量差，且标记线条多的空间；再按重合内外、长短边、点边、大小面分类", "annotation": "小球+2个空间对接→关系；2空间形状不同→线条；未标记：4454 标记：5666 标记数：1212 标记数量=线条数量差，且标记线条多的空间；标记重合区域内外；标记长短边；标记点边；标记大小面"}, "qs": [{"type": "一条式", "stem": "img/note/p010_q1_s.jpg", "opts": ["img/note/p010_q1_A.jpg", "img/note/p010_q1_B.jpg", "img/note/p010_q1_C.jpg", "img/note/p010_q1_D.jpg"], "orig": "img/note/p010_q1_orig.jpg", "ans": 0, "chain_note": "小球+2个空间对接→关系；2空间形状不同→线条；未标记4454、标记5666、标记数1212；标记数量=线条数量差，且标记线条多的空间"}, {"type": "分组分类", "stem": "img/note/p010_q2_s.jpg", "opts": ["img/note/p010_q2_A.jpg", "img/note/p010_q2_B.jpg", "img/note/p010_q2_C.jpg", "img/note/p010_q2_D.jpg"], "orig": "img/note/p010_q2_orig.jpg", "ans": 1, "chain_note": "标记重合区域内外"}, {"type": "分组分类", "stem": "img/note/p010_q3_s.jpg", "opts": ["img/note/p010_q3_A.jpg", "img/note/p010_q3_B.jpg", "img/note/p010_q3_C.jpg", "img/note/p010_q3_D.jpg"], "orig": "img/note/p010_q3_orig.jpg", "ans": 0, "chain_note": "标记长短边"}, {"type": "分组分类", "stem": "img/note/p010_q4_s.jpg", "opts": ["img/note/p010_q4_A.jpg", "img/note/p010_q4_B.jpg", "img/note/p010_q4_C.jpg", "img/note/p010_q4_D.jpg"], "orig": "img/note/p010_q4_orig.jpg", "ans": 3, "chain_note": "标记点边"}]}, {"page": 11, "cat": "标记", "topic": "标记·（续）", "chain": {"signal": "延续上页：标记落在角（大/小角、直/锐角）、重合区域、同侧或两侧位置", "exclude": "", "rule": "标记大小角分组；重合区域内外分组；标记直角/锐角分组；标记在线的同侧或两侧分组", "annotation": "标记大小角；重合区域内外；标记直角锐角；标记同侧或两侧"}, "qs": [{"type": "分组分类", "stem": "img/note/p011_q1_s.jpg", "opts": ["img/note/p011_q1_A.jpg", "img/note/p011_q1_B.jpg", "img/note/p011_q1_C.jpg", "img/note/p011_q1_D.jpg"], "orig": "img/note/p011_q1_orig.jpg", "ans": 0, "chain_note": "标记大小角"}, {"type": "分组分类", "stem": "img/note/p011_q2_s.jpg", "opts": ["img/note/p011_q2_A.jpg", "img/note/p011_q2_B.jpg", "img/note/p011_q2_C.jpg", "img/note/p011_q2_D.jpg"], "orig": "img/note/p011_q2_orig.jpg", "ans": 2, "chain_note": "重合区域内外"}, {"type": "分组分类", "stem": "img/note/p011_q3_s.jpg", "opts": ["img/note/p011_q3_A.jpg", "img/note/p011_q3_B.jpg", "img/note/p011_q3_C.jpg", "img/note/p011_q3_D.jpg"], "orig": "img/note/p011_q3_orig.jpg", "ans": 1, "chain_note": "标记直角锐角"}, {"type": "其他", "stem": "img/note/p011_q4_s.jpg", "opts": ["img/note/p011_q4_A.jpg", "img/note/p011_q4_B.jpg", "img/note/p011_q4_C.jpg", "img/note/p011_q4_D.jpg"], "orig": "img/note/p011_q4_orig.jpg", "ans": 3, "chain_note": "标记同侧或两侧；四图中找出与其他三个规律不同的一项"}, {"type": "分组分类", "stem": "img/note/p011_q5_s.jpg", "opts": ["img/note/p011_q5_A.jpg", "img/note/p011_q5_B.jpg", "img/note/p011_q5_C.jpg", "img/note/p011_q5_D.jpg"], "orig": "img/note/p011_q5_orig.jpg", "ans": 1, "chain_note": "标记同侧或两侧"}]}, {"page": 12, "cat": "标记", "topic": "标记·（续）", "chain": {"signal": "不规则外轮廓上带黑白圆点；或圆/三角/方块叠加，黑点位于重合区；阴影面内带标记", "exclude": "", "rule": "按标记在轮廓上的位置、标记是否在重合区域内、标记落在阴影面/空白面分组", "annotation": "本页无文字批注，仅选项圈注与图下蓝勾"}, "qs": [{"type": "一条式", "stem": "img/note/p012_q1_s.jpg", "opts": ["img/note/p012_q1_A.jpg", "img/note/p012_q1_B.jpg", "img/note/p012_q1_C.jpg", "img/note/p012_q1_D.jpg"], "orig": "img/note/p012_q1_orig.jpg", "ans": 3, "chain_note": "标记球相对不规则外框的位置（黑/白球位置）"}, {"type": "一条式", "stem": "img/note/p012_q2_s.jpg", "opts": ["img/note/p012_q2_A.jpg", "img/note/p012_q2_B.jpg", "img/note/p012_q2_C.jpg", "img/note/p012_q2_D.jpg"], "orig": "img/note/p012_q2_orig.jpg", "ans": 1, "chain_note": "标记黑点在复合图形相交区域的位置"}, {"type": "分组分类", "stem": "img/note/p012_q3_s.jpg", "opts": ["img/note/p012_q3_A.jpg", "img/note/p012_q3_B.jpg", "img/note/p012_q3_C.jpg", "img/note/p012_q3_D.jpg"], "orig": "img/note/p012_q3_orig.jpg", "ans": 1, "chain_note": "标记点与图形边的位置（打勾①④⑤）"}, {"type": "分组分类", "stem": "img/note/p012_q4_s.jpg", "opts": ["img/note/p012_q4_A.jpg", "img/note/p012_q4_B.jpg", "img/note/p012_q4_C.jpg", "img/note/p012_q4_D.jpg"], "orig": "img/note/p012_q4_orig.jpg", "ans": 2, "chain_note": "标记形状/位置（打勾①②④）"}]}, {"page": 13, "cat": "标记", "topic": "标记·（续）", "chain": {"signal": "两个黑点连成线，配合内部斜线看位置；或圆圈夹在平行线/相交线中间；黑点是否在同一面内", "exclude": "", "rule": "2黑点→连线 +内部斜线→位置；圆圈位于平行线中间或相交线中间；黑点是否在同一面内分组", "annotation": "2黑点→连线 +内部斜线→位置；圆圈位于平行线中间或相交线中间；黑点是否在同一面内"}, "qs": [{"type": "分组分类", "stem": "img/note/p013_q1_s.jpg", "opts": ["img/note/p013_q1_A.jpg", "img/note/p013_q1_B.jpg", "img/note/p013_q1_C.jpg", "img/note/p013_q1_D.jpg"], "orig": "img/note/p013_q1_orig.jpg", "ans": 0, "chain_note": "2黑点→连线 + 内部斜线→位置"}, {"type": "分组分类", "stem": "img/note/p013_q2_s.jpg", "opts": ["img/note/p013_q2_A.jpg", "img/note/p013_q2_B.jpg", "img/note/p013_q2_C.jpg", "img/note/p013_q2_D.jpg"], "orig": "img/note/p013_q2_orig.jpg", "ans": 3, "chain_note": "圆圈位于平行线中间或相交线中间"}]}, {"page": 14, "cat": "对称", "topic": "对称·对称方式", "chain": {"signal": "看到图形规则、无杂乱线条，先画对称轴，判断是轴对称、中心对称，还是轴+中心对称", "exclude": "", "rule": "按对称方式分组：轴对称 / 中心对称 / 轴对称+中心对称", "annotation": "对称方式：中心对称、轴+中心对称"}, "qs": [{"type": "分组分类", "stem": "img/note/p014_q1_s.jpg", "opts": ["img/note/p014_q1_A.jpg", "img/note/p014_q1_B.jpg", "img/note/p014_q1_C.jpg", "img/note/p014_q1_D.jpg"], "orig": "img/note/p014_q1_orig.jpg", "ans": 2, "chain_note": "按对称方式分组"}, {"type": "分组分类", "stem": "img/note/p014_q2_s.jpg", "opts": ["img/note/p014_q2_A.jpg", "img/note/p014_q2_B.jpg", "img/note/p014_q2_C.jpg", "img/note/p014_q2_D.jpg"], "orig": "img/note/p014_q2_orig.jpg", "ans": 3, "chain_note": "按对称方式分组"}, {"type": "分组分类", "stem": "img/note/p014_q3_s.jpg", "opts": ["img/note/p014_q3_A.jpg", "img/note/p014_q3_B.jpg", "img/note/p014_q3_C.jpg", "img/note/p014_q3_D.jpg"], "orig": "img/note/p014_q3_orig.jpg", "ans": 1, "chain_note": "按对称方式分组"}, {"type": "分组分类", "stem": "img/note/p014_q4_s.jpg", "opts": ["img/note/p014_q4_A.jpg", "img/note/p014_q4_B.jpg", "img/note/p014_q4_C.jpg", "img/note/p014_q4_D.jpg"], "orig": "img/note/p014_q4_orig.jpg", "ans": 1, "chain_note": "对称方式：中心对称、轴+中心对称"}, {"type": "分组分类", "stem": "img/note/p014_q5_s.jpg", "opts": ["img/note/p014_q5_A.jpg", "img/note/p014_q5_B.jpg", "img/note/p014_q5_C.jpg", "img/note/p014_q5_D.jpg"], "orig": "img/note/p014_q5_orig.jpg", "ans": 0, "chain_note": "按对称方式分组"}]}, {"page": 15, "cat": "对称", "topic": "对称·对称方式（续）", "chain": {"signal": "九宫格按行区分对称方式；或常规图形分轴对称与中心+轴两类；两段式延续对称属性", "exclude": "", "rule": "第1行中心对称；第2行轴对称；第3行中心对称+轴对称；136轴对称、245中心+轴", "annotation": "第1行：中心对称；第2行：轴对称；第3行：中心对称+轴对称；136轴对称 245中心+轴"}, "qs": [{"type": "九宫格", "stem": "img/note/p015_q1_s.jpg", "opts": ["img/note/p015_q1_A.jpg", "img/note/p015_q1_B.jpg", "img/note/p015_q1_C.jpg", "img/note/p015_q1_D.jpg"], "orig": "img/note/p015_q1_orig.jpg", "ans": 0, "chain_note": "第1行中心对称；第2行轴对称；第3行中心对称+轴对称"}, {"type": "分组分类", "stem": "img/note/p015_q2_s.jpg", "opts": ["img/note/p015_q2_A.jpg", "img/note/p015_q2_B.jpg", "img/note/p015_q2_C.jpg", "img/note/p015_q2_D.jpg"], "orig": "img/note/p015_q2_orig.jpg", "ans": null, "chain_note": "136轴对称，245中心+轴"}, {"type": "两段式", "stem": "img/note/p015_q3_s.jpg", "opts": ["img/note/p015_q3_A.jpg", "img/note/p015_q3_B.jpg", "img/note/p015_q3_C.jpg", "img/note/p015_q3_D.jpg"], "orig": "img/note/p015_q3_orig.jpg", "ans": 2, "chain_note": "两组对照找对称/位置规律"}]}, {"page": 16, "cat": "对称", "topic": "对称（对称+数量）", "chain": {"signal": "方阵中圆圈与叉号排列，既看整体对称又数元素数量", "exclude": "", "rule": "对称+数量结合考查；题干旁蓝笔标注50", "annotation": "对称+数量；题干蓝笔标注50"}, "qs": [{"type": "一条式", "stem": "img/note/p016_q1_s.jpg", "opts": ["img/note/p016_q1_A.jpg", "img/note/p016_q1_B.jpg", "img/note/p016_q1_C.jpg", "img/note/p016_q1_D.jpg"], "orig": "img/note/p016_q1_orig.jpg", "ans": 0, "chain_note": "对称+数量"}]}, {"page": 17, "cat": "对称", "topic": "对称·对称轴方向", "chain": {"signal": "图形都很规则，画出对称轴后看对称轴朝向（竖直/水平/45°），或多条对称轴夹角", "exclude": "对接", "rule": "画对称轴，方向依次旋转45°；两条对称轴夹角依次为0°、45°、90°；纯封闭+数量相等→形状→都对称", "annotation": "纯封闭+数量相等→形状→都对称；2个空间拼接→对接✗；都是对称图形，画对称轴→有垂直有重合；图形都很规则↓对称，画对称轴；两条对称轴夹角依次为0°、45°、90°"}, "qs": [{"type": "分组分类", "stem": "img/note/p017_q1_s.jpg", "opts": ["img/note/p017_q1_A.jpg", "img/note/p017_q1_B.jpg", "img/note/p017_q1_C.jpg", "img/note/p017_q1_D.jpg"], "orig": "img/note/p017_q1_orig.jpg", "ans": 1, "chain_note": "纯封闭+数量相等→形状→都对称；2个空间拼接→对接✗；都是对称图形，画对称轴→有垂直有重合"}, {"type": "一条式", "stem": "img/note/p017_q2_s.jpg", "opts": ["img/note/p017_q2_A.jpg", "img/note/p017_q2_B.jpg", "img/note/p017_q2_C.jpg", "img/note/p017_q2_D.jpg"], "orig": "img/note/p017_q2_orig.jpg", "ans": 1, "chain_note": "图形都很规则→对称，画对称轴"}, {"type": "两段式", "stem": "img/note/p017_q3_s.jpg", "opts": ["img/note/p017_q3_A.jpg", "img/note/p017_q3_B.jpg", "img/note/p017_q3_C.jpg", "img/note/p017_q3_D.jpg"], "orig": "img/note/p017_q3_orig.jpg", "ans": 2, "chain_note": "两组对照看对称轴方向"}, {"type": "两段式", "stem": "img/note/p017_q4_s.jpg", "opts": ["img/note/p017_q4_A.jpg", "img/note/p017_q4_B.jpg", "img/note/p017_q4_C.jpg", "img/note/p017_q4_D.jpg"], "orig": "img/note/p017_q4_orig.jpg", "ans": 3, "chain_note": "两条对称轴夹角依次为0°、45°、90°"}]}, {"page": 18, "cat": "对称", "topic": "对称·对称轴方向（续）", "chain": {"signal": "延续上页：九宫格/字母组看对称轴朝向；规则对称图形叠加直线数量限定", "exclude": "", "rule": "规则对称→对称轴方向；+每幅图都有6条直线；再按对称轴方向分组", "annotation": "规则对称→对称轴方向 +每幅图都有6条直线"}, "qs": [{"type": "九宫格", "stem": "img/note/p018_q1_s.jpg", "opts": ["img/note/p018_q1_A.jpg", "img/note/p018_q1_B.jpg", "img/note/p018_q1_C.jpg", "img/note/p018_q1_D.jpg"], "orig": "img/note/p018_q1_orig.jpg", "ans": 1, "chain_note": "九宫格按对称轴方向/对称性规律推"}, {"type": "九宫格", "stem": "img/note/p018_q2_s.jpg", "opts": ["img/note/p018_q2_A.jpg", "img/note/p018_q2_B.jpg", "img/note/p018_q2_C.jpg", "img/note/p018_q2_D.jpg"], "orig": "img/note/p018_q2_orig.jpg", "ans": 1, "chain_note": "九宫格字母按对称性规律推"}, {"type": "一条式", "stem": "img/note/p018_q3_s.jpg", "opts": ["img/note/p018_q3_A.jpg", "img/note/p018_q3_B.jpg", "img/note/p018_q3_C.jpg", "img/note/p018_q3_D.jpg"], "orig": "img/note/p018_q3_orig.jpg", "ans": 1, "chain_note": "规则对称→对称轴方向 + 每幅图都有6条直线"}, {"type": "一条式", "stem": "img/note/p018_q4_s.jpg", "opts": ["img/note/p018_q4_A.jpg", "img/note/p018_q4_B.jpg", "img/note/p018_q4_C.jpg", "img/note/p018_q4_D.jpg"], "orig": "img/note/p018_q4_orig.jpg", "ans": 3, "chain_note": "圆内黑白点随对称轴方向移动"}, {"type": "分组分类", "stem": "img/note/p018_q5_s.jpg", "opts": ["img/note/p018_q5_A.jpg", "img/note/p018_q5_B.jpg", "img/note/p018_q5_C.jpg", "img/note/p018_q5_D.jpg"], "orig": "img/note/p018_q5_orig.jpg", "ans": 0, "chain_note": "按对称轴方向/对称方式分组"}]}, {"page": 19, "cat": "对称", "topic": "对称·对称轴方向（续）", "chain": {"signal": "圆内都有一根线，先看线的移动；内外分离后看内部图形是否对称；或各组图形均带一条竖对称轴", "exclude": "", "rule": "圆内一根线→移动；内外分离→内部→对称；都有一条竖对称轴", "annotation": "圆内都有一根线→移动 +内外分离→内部→对称；都有一条竖对称轴"}, "qs": [{"type": "一条式", "stem": "img/note/p019_q1_s.jpg", "opts": ["img/note/p019_q1_A.jpg", "img/note/p019_q1_B.jpg", "img/note/p019_q1_C.jpg", "img/note/p019_q1_D.jpg"], "orig": "img/note/p019_q1_orig.jpg", "ans": 3, "chain_note": "圆内都有一根线→移动 + 内外分离→内部→对称"}, {"type": "一条式", "stem": "img/note/p019_q2_s.jpg", "opts": ["img/note/p019_q2_A.jpg", "img/note/p019_q2_B.jpg", "img/note/p019_q2_C.jpg", "img/note/p019_q2_D.jpg"], "orig": "img/note/p019_q2_orig.jpg", "ans": 3, "chain_note": "都有一条竖对称轴"}, {"type": "一条式", "stem": "img/note/p019_q3_s.jpg", "opts": ["img/note/p019_q3_A.jpg", "img/note/p019_q3_B.jpg", "img/note/p019_q3_C.jpg", "img/note/p019_q3_D.jpg"], "orig": "img/note/p019_q3_orig.jpg", "ans": null, "chain_note": "箭头方向随外框对称轴移动"}]}, {"page": 20, "cat": "对称", "topic": "对称·对称轴数量", "chain": {"signal": "规则图形画出对称轴后，数对称轴条数（1条/2条/3条…）分组或顺推", "exclude": "", "rule": "数对称轴数量：按条数分组；九宫格行列对称轴数 1,1,2 / 1,2,3 / 2,3,5", "annotation": "对称轴数量"}, "qs": [{"type": "分组分类", "stem": "img/note/p020_q1_s.jpg", "opts": ["img/note/p020_q1_A.jpg", "img/note/p020_q1_B.jpg", "img/note/p020_q1_C.jpg", "img/note/p020_q1_D.jpg"], "orig": "img/note/p020_q1_orig.jpg", "ans": null, "chain_note": "按对称轴数量分组"}, {"type": "分组分类", "stem": "img/note/p020_q3_s.jpg", "opts": ["img/note/p020_q3_A.jpg", "img/note/p020_q3_B.jpg", "img/note/p020_q3_C.jpg", "img/note/p020_q3_D.jpg"], "orig": "img/note/p020_q3_orig.jpg", "ans": null, "chain_note": "按对称轴数量分组"}, {"type": "九宫格", "stem": "img/note/p020_q4_s.jpg", "opts": ["img/note/p020_q4_A.jpg", "img/note/p020_q4_B.jpg", "img/note/p020_q4_C.jpg", "img/note/p020_q4_D.jpg"], "orig": "img/note/p020_q4_orig.jpg", "ans": 3, "chain_note": "对称轴数量：行内1,1,2 / 1,2,3 / 2,3,5"}]}];
+/* ===== 笔记页练习（数据源：《龙飞&花生十三 118页图推总结笔记》逐页裁剪，一页=一个练习单元） ===== */
+function notePages(){return (typeof NOTE_PAGES==="undefined")?[]:NOTE_PAGES}
+function notePageOf(p){const a=notePages();for(var i=0;i<a.length;i++)if(a[i].page===p)return a[i];return null}
+function noteIdx(p){const a=notePages();for(var i=0;i<a.length;i++)if(a[i].page===p)return i;return -1}
+function noteEsc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function noteOpen(page){S.nt={cat:null,page:page||0,ans:{}};const el=document.getElementById("noteModal");if(!el)return;el.style.display="flex";document.body.style.overflow="hidden";noteRender()}
+function noteClose(){const el=document.getElementById("noteModal");if(el)el.style.display="none";document.body.style.overflow=""}
+function noteGo(page){S.nt=S.nt||{};S.nt.page=page||0;S.nt.ans={};noteRender();const b=document.getElementById("noteBody");if(b)b.scrollTop=0}
+function noteCat(cat){S.nt=S.nt||{};S.nt.cat=cat;S.nt.page=0;noteRender();const b=document.getElementById("noteBody");if(b)b.scrollTop=0}
+function noteRender(){const b=document.getElementById("noteBody");if(b)b.innerHTML=noteHTML()}
+function noteJump(v){const n=parseInt(String(v||"").replace(/[^0-9]/g,""),10);if(!n)return;if(notePageOf(n))noteGo(n);else{const a=notePages().filter(function(x){return x.page>=n});if(a.length)noteGo(a[0].page)}}
+
+/* —— 练习记录：写入 S.h，mod 记为 'note'，与现有题库统计/错题本互不干扰 —— */
+function noteRecs(){return (S.h||[]).filter(function(r){return r.mod==="note"})}
+function noteKeyOf(p,qi){return "note_p"+p+"_"+qi}
+function noteState(p,qi){ /* 返回 -1 未答 / 0 错 / 1 对（取最近一次） */
+  let st=-1;const k=noteKeyOf(p,qi);
+  noteRecs().forEach(function(r){(r.qids||[]).forEach(function(x){if(x[0]===k)st=x[1]?1:0})});
+  return st;
+}
+function notePick(p,qi,opt){
+  const pg=notePageOf(p);if(!pg)return;
+  const q=pg.qs[qi];if(!q)return;
+  S.nt.ans[qi]=opt;
+  const ok=(typeof q.ans==="number")&&opt===q.ans;
+  const rec={mod:"note",t:Date.now(),total:1,correct:ok?1:0,secs:0,years:[],qids:[[noteKeyOf(p,qi),ok]]};
+  S.h=S.h||[];S.h.push(rec);if(typeof save==="function")save();
+  noteRender();
+}
+function noteResetPage(){const p=(S.nt||{}).page;if(!p)return;S.nt.ans={};
+  S.h=(S.h||[]).filter(function(r){return r.mod!=="note"||!(r.qids||[]).some(function(x){return String(x[0]).indexOf("note_p"+p+"_")===0})});
+  if(typeof save==="function")save();noteRender();
+}
+function noteNext(){const a=notePages();const i=noteIdx((S.nt||{}).page);
+  if(i>=0&&i<a.length-1)noteGo(a[i+1].page);}
+function notePrev(){const a=notePages();const i=noteIdx((S.nt||{}).page);
+  if(i>0)noteGo(a[i-1].page);}
+function noteToBank(i){try{noteClose();var q=curQB()[i];if(q)startThese([q])}catch(e){}}
+function noteRate(p){
+  const pg=notePageOf(p);if(!pg)return null;
+  let done=0,right=0,graded=0;
+  pg.qs.forEach(function(q,i){
+    if(typeof q.ans!=="number")return;   // 笔记未圈答案的题不计分
+    graded++;
+    const st=noteState(p,i);
+    if(st>=0){done++;if(st===1)right++}
+  });
+  return {done:done,right:right,total:pg.qs.length,graded:graded,rate:graded?Math.round(right/graded*100):0};
+}
+
+/* —— 列表页 —— */
+function noteHTML(){
+  const t=S.nt||{cat:null,page:0,ans:{}};
+  if(t.page)return notePracticeHTML(t.page);
+  const all=notePages().filter(function(x){return x.qs&&x.qs.length>0});
+  const cats={};all.forEach(function(p){(cats[p.cat]=cats[p.cat]||[]).push(p)});
+  const order=Object.keys(cats).sort(function(a,b){return cats[b].length-cats[a].length});
+  var h='<div class="nt-bar">';
+  h+='<input class="nt-jump" inputmode="numeric" placeholder="跳转到页码 p…" onkeydown="if(event.key===\'Enter\')noteJump(this.value)">';
+  h+='<select class="nt-sel" onchange="noteJump(this.value)"><option value="">按页跳转</option>';
+  all.slice().sort(function(a,b){return a.page-b.page}).forEach(function(p){h+='<option value="'+p.page+'">p'+p.page+' '+noteEsc(p.topic.slice(0,12))+'</option>'});
+  h+='</select></div>';
+  h+='<div class="nt-chips"><button class="nt-chip'+(t.cat?"":" on")+'" onclick="noteCat(null)">全部 '+all.length+' 页</button>';
+  order.forEach(function(c){h+='<button class="nt-chip'+(t.cat===c?" on":"")+'" onclick="noteCat(\''+noteEsc(c).replace(/'/g,"")+'\')">'+noteEsc(c)+' ('+cats[c].length+')</button>'});
+  h+='</div>';
+  const list=t.cat?(cats[t.cat]||[]):all;
+  h+='<div class="nt-cards">';
+  list.slice().sort(function(a,b){return a.page-b.page}).forEach(function(p){
+    var r=null;try{r=noteRate(p.page)}catch(e){}
+    h+='<button class="nt-card" onclick="noteGo('+p.page+')">';
+    h+='<div class="nt-ch"><span class="nt-pg">p'+p.page+'</span><b>'+noteEsc(p.topic)+'</b></div>';
+    h+='<div class="nt-cs">'+p.qs.length+' 题（可判分 '+(r?r.graded:0)+'）'+(r&&r.done?' · 已答 '+r.done+'/'+r.graded+'，对 '+r.right:'')+'</div>';
+    h+='<div class="nt-cq">'+noteEsc(p.chain&&p.chain.signal?String(p.chain.signal).slice(0,52):"")+'</div>';
+    h+='</button>';
+  });
+  h+='</div>';
+  return h;
+}
+
+/* —— 单页练习 —— */
+function notePracticeHTML(p){
+  const pg=notePageOf(p);if(!pg)return '<p class="nt-hint">该页尚未收录</p>';
+  const a=notePages();const i=noteIdx(p);const prev=i>0?a[i-1].page:0;const next=(i>=0&&i<a.length-1)?a[i+1].page:0;
+  const ch=pg.chain||{};const r=noteRate(p);
+  var h='<div class="nt-crumb"><button class="nt-lk" onclick="noteCat(null)">← 全部笔记页</button></div>';
+  h+='<div class="nt-head"><span class="nt-pg">p'+p+'</span><b>'+noteEsc(pg.topic)+'</b><span class="nt-meta">'+pg.qs.length+' 题'+(r?' · 可判分 '+r.graded+(r.done?' · 已答 '+r.done+'/'+r.graded+'，对 '+r.right:''):'')+'</span></div>';
+  try{var rel=(typeof treeQList==="function")?treeQList(p):[];
+    if(rel.length){h+='<div class="nt-rel">本库同链题目：'+rel.map(function(r){return '<button class="nt-relb" onclick="noteToBank('+r.i+')">#'+r.i+' '+noteEsc(r.q.point)+'</button>'}).join("")+'</div>'}
+  }catch(e){}
+  h+='<details class="nt-chain"'+(r&&r.done<pg.qs.length?" open":"")+'><summary>本页判定链（笔记原文提炼，共 4 段）</summary>';
+  h+='<div class="nt-kv"><b>看到什么</b><p>'+noteEsc(ch.signal)+'</p></div>';
+  h+='<div class="nt-kv"><b>先排除</b><p>'+noteEsc(ch.exclude||"无")+'</p></div>';
+  h+='<div class="nt-kv"><b>判定口径</b><p>'+noteEsc(ch.rule)+'</p></div>';
+  if(ch.annotation)h+='<div class="nt-kv"><b>原文批注</b><p class="nt-dim">'+noteEsc(ch.annotation)+'</p></div>';
+  h+='</details>';
+  pg.qs.forEach(function(q,qi){
+    const st=noteState(p,qi);const picked=(S.nt.ans||{})[qi];
+    const answered=(typeof picked==="number");
+    h+='<section class="nt-q"><div class="nt-qt">第 '+(qi+1)+' 题'+(q.type?'<span class="nt-tp">'+noteEsc(q.type)+'</span>':'')+(st>=0?'<span class="nt-done">'+(st===1?"✓ 已对":"✗ 曾错")+'</span>':'')+'</div>';
+    h+='<div class="nt-stem"><img loading="lazy" src="'+noteEsc(q.stem)+'" alt="p'+p+' 第'+(qi+1)+'题题干"></div>';
+    h+='<div class="nt-opts">';
+    q.opts.forEach(function(src,oi){
+      var cls="nt-opt";
+      if(answered){
+        if(oi===q.ans)cls+=" ok";
+        else if(oi===picked)cls+=" no";
+      }
+      h+='<button class="'+cls+'"'+(answered?"":" onclick=\"notePick("+p+","+qi+","+oi+")\"")+'><span class="nt-lab">'+"ABCD"[oi]+'</span><img loading="lazy" src="'+noteEsc(src)+'" alt="选项'+"ABCD"[oi]+'"></button>';
+    });
+    h+='</div>';
+    if(answered){
+      var res;
+      if(typeof q.ans!=="number")res='<span class="nt-null">本页该题无圈注答案，笔记未给出答案</span>';
+      else if(picked===q.ans)res='<b class="nt-ok">答对</b>，笔记圈注为 '+"ABCD"[q.ans];
+      else res='<b class="nt-no">答错</b>，正确项为 '+"ABCD"[q.ans]+'，笔记圈注同此';
+      if(typeof q.ans!=="number")res='<span class="nt-null">笔记此页未圈答案（选项区无圈注），本题不计入正确率；你的选择已记录</span>';
+      h+='<div class="nt-res">'+res+'</div>';
+    }
+    if(q.chain_note)h+='<div class="nt-cn"><b>判定依据</b>'+noteEsc(q.chain_note)+'</div>';
+    h+='<details class="nt-orig"><summary>看笔记原图（p'+p+' 第 '+(qi+1)+' 题，含圈注）</summary><img loading="lazy" src="'+noteEsc(q.orig)+'" alt="笔记原图"></details>';
+    h+='</section>';
+  });
+  h+='<div class="nt-foot"><div class="nt-rate">'+(r?('本页 '+r.total+' 题，可判分 '+r.graded+' 题；已答 '+r.done+'，正确 '+r.right+'（正确率 '+r.rate+'%）'):'')+'</div>';
+  h+='<div class="nt-btns">';
+  if(prev)h+='<button class="btn ghost" onclick="noteGo('+prev+')">← p'+prev+'</button>';
+  h+='<button class="btn ghost" onclick="noteResetPage()">本页重做</button>';
+  if(next)h+='<button class="btn" onclick="noteGo('+next+')">p'+next+' →</button>';
+  h+='</div></div>';
+  return h;
+}
 function init(){const st=L();S.h=st.h||[];if(!S.setup.pts)S.setup.pts=new Set(PD_POINTS);renderSetup();document.querySelectorAll(".navbar .nt").forEach(n=>{n.onclick=()=>setMod(n.dataset.m)});view("setup")}
 init();
 </script>
@@ -663,6 +864,12 @@ init();
   <div class="tm-box">
     <div class="tm-hd"><span>🌳 图推决策树</span><span class="tm-sub">源自《龙飞&amp;花生十三 118页图推总结笔记》</span><button class="tm-x" onclick="treeClose()" aria-label="关闭">✕</button></div>
     <div class="tm-bd" id="treeBody"></div>
+  </div>
+</div>
+<div id="noteModal" data-note-module="1" role="dialog" aria-modal="true" aria-label="笔记页练习">
+  <div class="nt-box">
+    <div class="nt-hd"><span>📒 笔记页练习</span><span class="nt-sub">一页一个练习单元 · 源《龙飞&amp;花生十三 118页图推总结笔记》</span><button class="nt-x" onclick="noteClose()" aria-label="关闭">✕</button></div>
+    <div class="nt-bd" id="noteBody"></div>
   </div>
 </div>
 </body>
